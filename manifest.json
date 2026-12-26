@@ -1,0 +1,27 @@
+{
+  "name": "テイケイブン｜校内・保護者向けの定型文の引き出し",
+  "short_name": "テイケイブン",
+  "description": "校内の連絡、保護者へのメール、電話の言い方、依頼やお礼など、よく書く文を引き出しのようにしまえるアプリ。日付・時刻・相手の名前は空らんになっていて、入れるとその場で文ができあがり、1タップでコピーできます。よく使う文は上に。自分の文の追加、",
+  "id": "/teikeibun/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f766e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
